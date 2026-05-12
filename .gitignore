@@ -1,0 +1,12 @@
+# Ignorar directorios de trabajo de Terraform
+
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ignorar archivos de variables sensibles
+
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
